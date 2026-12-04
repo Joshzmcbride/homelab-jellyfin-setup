@@ -23,4 +23,4 @@ Documentation of my self-hosted Jellyfin server, including setup steps, configur
     - Full linux server
 
 
-initial README
+
